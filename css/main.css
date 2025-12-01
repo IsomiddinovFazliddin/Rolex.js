@@ -150,6 +150,35 @@ body.dark .modal .close i {
 body.dark .modal .close i:hover {
   color: var(--mainColor);
 }
+body.dark .myCard {
+  background-color: #1f1f1f;
+  color: var(--darkColor);
+}
+body.dark .myCard h2,
+body.dark .myCard h3 {
+  color: var(--darkColor) !important;
+}
+body.dark .myCard .card span {
+  color: var(--darkColor) !important;
+}
+body.dark .myCard .card .imgs {
+  background-color: #292929;
+  border: 1px solid #333333;
+}
+body.dark .myCard .card .btns button {
+  background-color: #292929;
+  border: 1px solid #333333;
+}
+body.dark .myCard .card .btns button i {
+  color: var(--darkColor);
+}
+body.dark .myCard .content h5,
+body.dark .myCard .content h6 {
+  color: var(--darkColor);
+}
+body.dark .close i {
+  color: var(--darkColor);
+}
 
 .container {
   max-width: 1200px;
@@ -802,6 +831,141 @@ footer .col h6 {
   color: var(--mainColor);
 }
 
+.myCard {
+  position: fixed;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #fcfcfc;
+  z-index: 10;
+  transition: all 0.3s ease-in-out;
+  transform: scale(0);
+}
+.myCard .container {
+  text-align: center;
+  padding: 30px 20px;
+}
+.myCard h2 {
+  font-weight: 500;
+  font-size: 20px;
+  letter-spacing: 4%;
+  color: var(--textColor);
+  margin-bottom: 10px;
+}
+.myCard .card {
+  display: grid;
+  gap: 20px;
+}
+.myCard .card .box {
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.myCard .card .imgs {
+  width: 110px;
+  height: 120px;
+  background-color: #fff;
+  border: 1px solid #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.myCard .card .imgs img {
+  height: 100px;
+}
+.myCard .card .text {
+  text-align-last: left;
+}
+.myCard .card .text h3 {
+  font-weight: 500;
+  font-size: 15px;
+  letter-spacing: 4%;
+  color: var(--textColor);
+  margin-bottom: 10px;
+}
+.myCard .card .text h4 {
+  font-weight: 500;
+  font-size: 13px;
+  color: var(--mainColor);
+  margin-bottom: 10px;
+  margin-bottom: 40px;
+}
+.myCard .card .price {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.myCard .card .price .btns {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.myCard .card .price .btns span {
+  font-weight: 400;
+  font-size: 12px;
+  color: var(--textColor);
+}
+.myCard .card .price .btns button {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  border: 1px solid #f0f0f0;
+  cursor: pointer;
+}
+.myCard .card .price .btns button:hover i {
+  color: var(--mainColor);
+}
+.myCard .card .price .btns button i {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--textColor);
+  transition: all 0.3s ease-in-out;
+}
+.myCard .card .deleteBtn {
+  cursor: pointer;
+  color: var(--mainColor);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.myCard .content {
+  width: 256px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin: 0 auto;
+  margin-top: 50px;
+}
+.myCard .content h6 {
+  font-weight: 400;
+  font-size: 13px;
+  color: var(--textColor);
+}
+.myCard .content h5 {
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--textColor);
+}
+.myCard .close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+.myCard .close i {
+  color: var(--textColor);
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.myCard .close i:hover {
+  color: var(--mainColor);
+}
+
 @media (max-width: 767px) {
   nav .container {
     padding: 20px 20px;
@@ -933,5 +1097,8 @@ footer .col h6 {
   }
   footer .card {
     flex-direction: column;
+  }
+  .myCard.active {
+    transform: scale(1);
   }
 }/*# sourceMappingURL=main.css.map */
